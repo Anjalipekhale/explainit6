@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExplainIt6 🌟</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>ExplainIt6 🌟</h1>
+      <p>Pick a concept and I'll explain it like you're 6!</p>
+      <div class="search-container">
+        <input type="text" id="custom-topic"
+          placeholder="Or ask about anything else...">
+        <button id="ask-button">Ask!</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="cards-container">
+        <div class="concept-card" data-topic="credit card">
+          <div class="card-icon">💳</div>
+          <div class="card-title">Credit Card</div>
+        </div>
+        <div class="concept-card" data-topic="wifi">
+          <div class="card-icon">📶</div>
+          <div class="card-title">WiFi</div>
+        </div>
+        <div class="concept-card" data-topic="large language model">
+          <div class="card-icon">🤖</div>
+          <div class="card-title">LLM</div>
+        </div>
+        <div class="concept-card" data-topic="sleep">
+          <div class="card-icon">😴</div>
+          <div class="card-title">Sleep</div>
+        </div>
+        <div class="concept-card" data-topic="rainbow">
+          <div class="card-icon">🌈</div>
+          <div class="card-title">Rainbow</div>
+        </div>
+        <div class="concept-card" data-topic="computer">
+          <div class="card-icon">💻</div>
+          <div class="card-title">Computer</div>
+        </div>
+      </div>
+    </main>
+
+    <div id="loading-overlay" class="hidden">
+      <div class="spinner"></div>
+      <p>Thinking like a 6-year-old...</p>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ for curious minds</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

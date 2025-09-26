@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concept Explanation</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <h1>ExplainIt6 🌟</h1>
+      <button id="back-button" class="back-btn">← Back</button>
+    </header>
+
+    <main class="concept-main">
+      <div class="concept-header">
+        <h2 id="concept-title">What is this?</h2>
+        <div class="concept-icon" id="concept-icon">❓</div>
+      </div>
+
+      <div class="explanation-container">
+        <div id="loading-explanation" class="loading">
+          <div class="spinner"></div>
+          <p>Thinking like a 6-year-old...</p>
+        </div>
+        <div id="concept-explanation" class="hidden"></div>
+        <div id="error-message" class="hidden error-message">
+          <p>⚠️ Oops! Something went wrong. Please try again.</p>
+          <button id="retry-button" class="retry-btn">Try Again</button>
+        </div>
+      </div>
+
+      <div class="interactive-section">
+        <button id="speak-button" class="interactive-btn">🔊 Read Aloud</button>
+        <button id="simplify-button" class="interactive-btn">✨ Simplify
+          More</button>
+        <button id="example-button" class="interactive-btn">📖 Show
+          Example</button>
+      </div>
+    </main>
+
+    <script src="js/concept.js"></script>
+  </body>
+</html>
